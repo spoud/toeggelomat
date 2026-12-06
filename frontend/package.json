@@ -22,7 +22,7 @@
     "@angular/platform-browser": "^22.3.2",
     "@angular/platform-browser-dynamic": "^22.3.2",
     "@angular/router": "^22.3.2",
-    "@apollo/client": "^4.3.8",
+    "@apollo/client": "^4.3.9",
     "@ng-bootstrap/ng-bootstrap": "^21.0.0",
     "@popperjs/core": "^2.11.8",
     "apollo-angular": "^14.2.0",
